@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data & datasets
+data/
+dataset/
+images/
+swanlog/
+
+# Model outputs
+sd_model_output/
+
+# IDE
+.idea/
+.vscode/
